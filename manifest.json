@@ -1,0 +1,9 @@
+{
+  "name": "本物の愛を手に入れる365日",
+  "short_name": "愛の365日",
+  "description": "毎日ひとつ、今日の言葉を届ける2人だけのWebアプリ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF6F3",
+  "theme_color": "#C9928A"
+}

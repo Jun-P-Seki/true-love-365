@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#C9928A" />
+  <title>本物の愛を手に入れる365日</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <p id="dateLabel" class="date-label"></p>
+      <span id="dayNumber" class="day-badge"></span>
+    </header>
+
+    <section class="card" aria-live="polite">
+      <p id="category" class="category"></p>
+      <blockquote id="quoteText" class="quote-text">読み込み中...</blockquote>
+      <p id="author" class="author"></p>
+      <p id="note" class="note"></p>
+
+      <div class="actions">
+        <button id="favBtn" type="button" class="btn btn-fav">♡ お気に入り</button>
+      </div>
+    </section>
+
+    <nav class="nav-controls" aria-label="日付移動">
+      <button id="prevBtn" type="button" class="btn btn-sub">← 前の日</button>
+      <button id="todayBtn" type="button" class="btn btn-main">今日</button>
+      <button id="nextBtn" type="button" class="btn btn-sub">次の日 →</button>
+    </nav>
+
+    <section class="favorites-section">
+      <h2>お気に入りの言葉</h2>
+      <ul id="favList" class="fav-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
